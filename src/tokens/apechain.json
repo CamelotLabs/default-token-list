@@ -232,8 +232,8 @@
   },
   {
     "chainId": 33139,
-    "symbol": "wETH",
-    "name": "Wrapped Ether",
+    "symbol": "lzwETH",
+    "name": "Layer Zero Wrapped Ether",
     "address": "0xf4D9235269a96aaDaFc9aDAe454a0618eBE37949",
     "logoURI": "BASE_URL/assets/weth.svg",
     "decimals": 18,
@@ -241,8 +241,8 @@
   },
   {
     "chainId": 33139,
-    "symbol": "USDC",
-    "name": "USDC",
+    "symbol": "lzUSDC",
+    "name": "lzUSDC",
     "address": "0xF1815bd50389c46847f0Bda824eC8da914045D14",
     "logoURI": "BASE_URL/assets/usdc.svg",
     "decimals": 6,
@@ -251,8 +251,8 @@
   },
   {
     "chainId": 33139,
-    "symbol": "USDT",
-    "name": "USDT",
+    "symbol": "lzUSDT",
+    "name": "lzUSDT",
     "address": "0x674843C06FF83502ddb4D37c2E09C01cdA38cbc8",
     "logoURI": "BASE_URL/assets/usdt.svg",
     "decimals": 6,
@@ -375,5 +375,38 @@
     "logoURI": "BASE_URL/assets/monke.png",
     "decimals": 18,
     "quote": "other"
-    }
+    },
+  
+    {
+    "chainId": 33139,
+    "symbol": "$USDC",
+    "name": "USDC",
+    "address": "0x335B6f2Fa4De00a3Ff962548C96D578E02c37b0E",
+    "logoURI": "BASE_URL/assets/usdc.svg",
+    "decimals": 18,
+    "quote": "derived_stable"
+  },
+
+      {
+    "chainId": 33139,
+    "symbol": "$wETH",
+    "name": "wETH",
+    "address": "0x547E1c89ea2e60085C4cC277dA16e5F3F255E1a3",
+    "logoURI": "BASE_URL/assets/weth.svg",
+    "decimals": 18,
+    "quote": "other"
+  },
+
+        {
+    "chainId": 33139,
+    "symbol": "$wstETH",
+    "name": "Lido Wrapped Staked Eth",
+    "address": "0x6be14E674f741faa78da2fEcF00870C8B753A0BB",
+    "logoURI": "BASE_URL/assets/wstETH.svg",
+    "decimals": 18,
+    "quote": "other"
+  },
+  
 ]
+
+
