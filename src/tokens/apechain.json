@@ -342,7 +342,7 @@
   },
   {
     "chainId": 33139,
-    "symbol": "$LE",
+    "symbol": "LE",
     "name": "LAGMI",
     "address": "0x1f7ef975E14d3d9d8D0592E5040635026F4851e0",
     "logoURI": "BASE_URL/assets/le.png",
@@ -351,7 +351,7 @@
   },
   {
     "chainId": 33139,
-    "symbol": "$JMY",
+    "symbol": "JMY",
     "name": "Jimmy Art",
     "address": "0xB85E1fb5Ab746a1161025Bdd609BA3d5A897e23b",
     "logoURI": "BASE_URL/assets/jmy.png",
@@ -360,7 +360,7 @@
   },
   {
     "chainId": 33139,
-    "symbol": "$MONO",
+    "symbol": "MONO",
     "name": "Mono",
     "address": "0x5Ee8ad3ED7f49DDa07F3Fe84b3D12370c4F2E665",
     "logoURI": "BASE_URL/assets/mono.png",
@@ -369,44 +369,40 @@
   },
   {
     "chainId": 33139,
-    "symbol": "$MONKE",
+    "symbol": "MONKE",
     "name": "Monke Coin",
     "address": "0x2793df5A11b10bfF6Fd14240ecBa269194ad53F0",
     "logoURI": "BASE_URL/assets/monke.png",
     "decimals": 18,
     "quote": "other"
-    },
-  
-    {
+  },
+  {
     "chainId": 33139,
-    "symbol": "$USDC",
+    "symbol": "USDC",
     "name": "USDC",
     "address": "0x335B6f2Fa4De00a3Ff962548C96D578E02c37b0E",
     "logoURI": "BASE_URL/assets/usdc.svg",
     "decimals": 18,
     "quote": "derived_stable"
   },
-
-      {
+  {
     "chainId": 33139,
-    "symbol": "$wETH",
+    "symbol": "WETH",
     "name": "wETH",
     "address": "0x547E1c89ea2e60085C4cC277dA16e5F3F255E1a3",
     "logoURI": "BASE_URL/assets/weth.svg",
     "decimals": 18,
     "quote": "other"
   },
-
-        {
+  {
     "chainId": 33139,
-    "symbol": "$wstETH",
+    "symbol": "wstETH",
     "name": "Lido Wrapped Staked Eth",
     "address": "0x6be14E674f741faa78da2fEcF00870C8B753A0BB",
-    "logoURI": "BASE_URL/assets/wstETH.svg",
+    "logoURI": "BASE_URL/assets/wsteth.svg",
     "decimals": 18,
     "quote": "other"
-  },
-  
+  }
 ]
 
 
